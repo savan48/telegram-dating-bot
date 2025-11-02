@@ -99,4 +99,5 @@ def normalize_avoid(text: str):
 async def avoid_step(update: Update, context: ContextTypes.DEFAULT_TYPE):
     avoid = normalize_avoid(update.message.text)
     upsert(update.effective_user.id, avoid_list=avoid)
-    u = get_user(update.effective_user.i
+    u = get_user(update.effective_user.id)
+
